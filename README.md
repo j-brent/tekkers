@@ -1,16 +1,23 @@
 # tekkers
 
-A collection of [agent skills](https://docs.claude.com/en/docs/claude-code/skills) — reusable capabilities the agent can load on demand.
+A **personal** collection of [agent skills](https://docs.claude.com/en/docs/claude-code/skills) — reusable capabilities the agent can load on demand. Built for my own use; anyone's welcome to them, but they're not designed for wide use and come as-is.
+
+The skills here aim to follow the conventions and best practices catalogued at [agentskills.io](https://agentskills.io). Summaries of those conventions and a distilled authoring cheat sheet live in [`docs/`](docs/).
+
+## Using these skills
+
+> **TODO:** Document how to install and load these skills — where a skill folder must live for Claude Code to discover it (`~/.claude/skills/`, a project's `.claude/skills/`, etc.) and whether to copy or symlink this repo.
 
 ## Layout
 
 ```
 tekkers/
 ├── README.md
+├── docs/                    # reference material for writing skills
 └── skills/
     ├── _template/            # copy this to start a new skill
     │   └── SKILL.md
-    └── harden-script/        # one folder per skill (name = folder = kebab-case verb)
+    └── hardening-scripts/    # one folder per skill (folder name == frontmatter name)
         ├── SKILL.md
         └── reference.md
 ```
@@ -23,15 +30,15 @@ Every skill has a `SKILL.md` that opens with YAML frontmatter:
 
 ```yaml
 ---
-name: harden-script
-description: One sentence on what it does, then a "Use when…" clause, then optional trigger phrases.
+name: hardening-scripts
+description: …
 metadata:
   author: br
   version: "1.0"
 ---
 ```
 
-- **`name`** — kebab-case id, identical to the folder name. Prefer a verb phrase (`harden-script`, not `script-hardening`) — skills are actions.
+- **`name`** — kebab-case id, identical to the folder name. **The prevailing convention in this repo is gerund form** (verb + -ing): `hardening-scripts`, `analyzing-spreadsheets` — the name reads as the capability the skill provides. This follows Anthropic's recommended house style; the open standard only requires lowercase letters, numbers, and hyphens.
 - **`description`** — the only text the agent sees when deciding whether to load the skill. Make it specific and use the words a user would actually say. Include a `Use when…` clause and, where helpful, `Trigger phrases include …`.
 - **body** — the instructions, reference material, or process the agent follows once the skill is loaded.
 
@@ -42,8 +49,6 @@ metadata:
 3. Write a sharp `description` — this is what gets the skill picked up.
 4. Fill in the body.
 
-## Skills
+## A note on conventions
 
-| Skill | What it does |
-|-------|--------------|
-| [harden-script](skills/harden-script/SKILL.md) | Write shell and Python scripts that don't fail — prevent common breakage, fail loudly when unavoidable, structure for composability. |
+The structure and best practices for skills are still evolving — frontmatter fields, discovery rules, and recommended formats change over time. Treat the format shown here as a snapshot, not a fixed standard. Check [agentskills.io](https://agentskills.io) and the [official skills docs](https://docs.claude.com/en/docs/claude-code/skills) periodically — [`docs/`](docs/) captures both as of July 2026 — and when conventions shift, update `_template/` first so every new skill inherits the current form.
