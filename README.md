@@ -13,16 +13,43 @@ The skills here aim to follow the conventions and best practices catalogued at [
 ```
 tekkers/
 ├── README.md
-├── docs/                    # reference material for writing skills
-└── skills/
-    ├── _template/            # copy this to start a new skill
-    │   └── SKILL.md
-    └── hardening-scripts/    # one folder per skill (folder name == frontmatter name)
-        ├── SKILL.md
-        └── reference.md
+├── docs/                      # reference material for writing skills
+├── .claude-plugin/
+│   └── marketplace.json       # lists the plugins below
+├── skills/                    # standalone skills, one folder per skill
+│   ├── _template/             # copy this to start a new skill
+│   └── hardening-scripts/     # folder name == frontmatter name
+│       ├── SKILL.md
+│       └── reference.md
+└── plugins/                   # bundles of related skills
+    └── <plugin>/
+        ├── .claude-plugin/plugin.json
+        └── skills/<skill>/SKILL.md
 ```
 
-Each skill is a folder under `skills/`. The folder name is the skill's id and must match the `name` in its `SKILL.md` frontmatter. Any supporting files (reference docs, scripts, data) live in the same folder and are referenced with relative paths.
+Each skill is a folder containing a `SKILL.md`. The folder name is the skill's id and must match the `name` in its frontmatter. Supporting files (reference docs, scripts, data) live in the same folder and are referenced with relative paths. Skills inside a plugin reference their siblings as `../<skill>/`.
+
+## Plugins
+
+Plugin skills are namespaced by the plugin name, for example `/tufte:tufte-evaluate`.
+
+- **`dev-team`** — 19 role skills (`architect`, `auditor`, `backend-developer`, `code-reviewer`, `database-developer`, `dependency-manager`, `devops-engineer`, `frontend-developer`, `infrastructure-developer`, `mobile-developer`, `project-manager`, `qa-tester`, `release-manager`, `security-analyst`, `strategic-advisor`, `tech-lead`, `technical-writer`, `test-engineer`, `ux-designer`) plus `continuous-learning`, `review-knowledge` and `knowledge-base`. Learnings are written to the installed project's `.claude/learnings/`, not to the plugin.
+- **`tufte`** — `tufte-build`, `tufte-chartjunk`, `tufte-evaluate`, `tufte-explain`, `tufte-rewrite`, backed by `tufte-knowledge`.
+- **`writing`** — `analyze-audience`, `ask-about`, `explain-principle`, `proofread`, `request-skill`, `rewrite`, `summarize-knowledge`, `write`, `writing-assistant`, backed by `writing-knowledge`.
+
+## Standalone skills
+
+**Testing** — `myers-test-critic`, `myers-test-designer`
+
+**Scripting** — `hardening-scripts`
+
+**Visualization and design** — `graph-viz`, `br-semantic-designer`, `book-summary-infographic`
+
+**Analysis and planning** — `br-solution-conductor`
+
+**C++ dependencies** — `cve-research`, `dep-and-branch-map`
+
+**Utilities** — `br-image-processing`, `br-windows-screenshot`, `br-prime`
 
 ## Anatomy of a skill
 
