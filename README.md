@@ -51,6 +51,8 @@ Plugin skills are namespaced by the plugin name, for example `/tufte:tufte-evalu
 
 **Utilities** — `br-image-processing`, `br-windows-screenshot`, `br-prime`
 
+**Writing for humans** — `onw-write-for-humans`, `onw-interrogate-draft`, `onw-pick-the-shape`
+
 ## Anatomy of a skill
 
 Every skill has a `SKILL.md` that opens with YAML frontmatter:
