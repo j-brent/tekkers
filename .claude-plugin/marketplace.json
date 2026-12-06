@@ -1,0 +1,9 @@
+{
+  "name": "tekkers",
+  "owner": { "name": "Brent Runyan" },
+  "plugins": [
+    { "name": "dev-team", "source": "./plugins/dev-team", "description": "AI dev-team role skills plus continuous-learning and knowledge-base." },
+    { "name": "tufte", "source": "./plugins/tufte", "description": "Tufte visualization principles: build, evaluate, explain, rewrite, chartjunk." },
+    { "name": "writing", "source": "./plugins/writing", "description": "Writing assistant: draft, rewrite, proofread, audience analysis." }
+  ]
+}
