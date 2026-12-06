@@ -11,7 +11,7 @@ This skill is one half of a pair. **`myers-test-designer`** builds test sets to 
 
 ## Start by reading the Standard
 
-The reference files are shared with the designer and live in `../myers-test-designer/references/`; every `references/` path below resolves there. Read `references/00-the-standard.md` first. Its section 6 (checks C1-R8) is your rubric. Then read `references/01-test-case-design.md` for the procedures you are auditing against. Read the others when needed:
+Read `references/00-the-standard.md` first. Its section 6 (checks C1-R8) is your rubric. Then read `references/01-test-case-design.md` for the procedures you are auditing against. Read the others when needed:
 
 - module, function, or class under test: `02-module-testing.md`
 - function, system, acceptance, installation level; completion criteria: `03-higher-order-testing.md`
