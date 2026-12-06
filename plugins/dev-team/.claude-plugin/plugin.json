@@ -1,0 +1,6 @@
+{
+  "name": "dev-team",
+  "version": "0.1.0",
+  "description": "AI dev-team role skills (architect, auditor, developers, reviewers, QA, release, security and more) plus continuous-learning, review-knowledge and knowledge-base.",
+  "author": { "name": "Brent Runyan" }
+}
