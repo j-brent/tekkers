@@ -14,6 +14,7 @@ The skills here aim to follow the conventions and best practices catalogued at [
 tekkers/
 ├── README.md
 ├── docs/                      # reference material for writing skills
+├── site/                      # GitHub Pages demo site
 ├── .claude-plugin/
 │   └── marketplace.json       # lists the plugins below
 ├── skills/                    # standalone skills, one folder per skill
@@ -52,6 +53,10 @@ Plugin skills are namespaced by the plugin name, for example `/tufte:tufte-evalu
 **Utilities** — `br-image-processing`, `br-windows-screenshot`, `br-prime`
 
 **Writing for humans** — `onw-write-for-humans`, `onw-interrogate-draft`, `onw-pick-the-shape`
+
+## Demo site
+
+GitHub Pages serves [`site/`](site/) at <https://j-brent.github.io/tekkers/>. It includes the [ONW rewrite examples](https://j-brent.github.io/tekkers/onw-examples/), which show the `onw-` skills at work on real agent messages. The workflow in `.github/workflows/pages.yml` copies `skills/onw-*/` next to that page so its rule links open the current skill files.
 
 ## Anatomy of a skill
 
