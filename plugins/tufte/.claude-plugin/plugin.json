@@ -1,0 +1,6 @@
+{
+  "name": "tufte",
+  "version": "0.1.0",
+  "description": "Edward Tufte's visualization principles: build, evaluate, explain, rewrite and chartjunk skills, backed by a Tufte knowledge base.",
+  "author": { "name": "Brent Runyan" }
+}
