@@ -1,0 +1,6 @@
+{
+  "name": "writing",
+  "version": "0.1.0",
+  "description": "Writing assistant skills: draft, rewrite, proofread, audience analysis and principle explanations, backed by a writing knowledge base.",
+  "author": { "name": "Brent Runyan" }
+}
